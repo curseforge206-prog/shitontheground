@@ -1,3 +1,4 @@
+
 package com.toiletsurvival.integration;
 
 import breenihilation.hemodynamics.Hemodynamics;
@@ -14,11 +15,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
-/**
- * Avvia il motore originale di Hemodynamics dentro Toilet Survival.
- * Il sistema automatico di sangue da danno è disabilitato: gli schizzi
- * vengono richiesti esplicitamente solo da evacuazione ed esplosione intestinale.
- */
 public final class HemodynamicsBridge {
     private static boolean initialized;
 
@@ -33,7 +29,6 @@ public final class HemodynamicsBridge {
         BloodEventPlatform.install(BloodEventPlatformImpl::registerStartTracking);
         Hemodynamics.init();
 
-        // Nessun effetto automatico quando si feriscono o uccidono mob.
         HemodynamicsConfig config = HemodynamicsConfig.get();
         if (config != null) {
             config.bleedFromDamage = false;
@@ -46,13 +41,15 @@ public final class HemodynamicsBridge {
     }
 
     public static void evacuationJet(ServerLevel level, Player player, Vec3 origin, Vec3 direction, int tier) {
-        float intensity = Math.min(2.0f, 0.75f + tier * 0.16f);
-        int droplets = Math.min(180, 56 + tier * 18);
-        BloodSpillManager.spawnMouthJet(level, player, origin, direction, intensity, droplets);
+        float intensity = Math.min(3.0f, 1.25f + tier * 0.22f);
+        int droplets = Math.min(400, 160 + tier * 45);
+
+        BloodSpillManager.spawnMouthJet(
+            level, player, origin, direction, intensity, droplets
+        );
     }
 
     public static void intestinalExplosion(ServerLevel level, Player player) {
-        // API originale: stessa esplosione radiale di Hemodynamics.
         breenihilation.hemodynamics.api.HemodynamicsAPI.explode(level, player, true);
     }
 }
