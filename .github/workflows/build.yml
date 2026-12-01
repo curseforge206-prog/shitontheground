@@ -1,0 +1,32 @@
+name: Build ToiletSurvival
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Controlla i suoni OGG
+        run: |
+          OUT=src/main/resources/assets/toiletsurvival/sounds
+          for n in strain_1 strain_2 strain_3 explosion flush rumble splat; do
+            test -f "$OUT/$n.ogg" || { echo "::error::Manca $n.ogg"; exit 1; }
+          done
+
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: 8.5
+
+      - name: Build
+        run: gradle build --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ToiletSurvival
+          path: build/libs/ToiletSurvival.jar
