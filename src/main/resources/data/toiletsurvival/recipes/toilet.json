@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L  ",
+    "QCQ",
+    "QQQ"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lever"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "C": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "result": {
+    "item": "toiletsurvival:toilet"
+  }
+}
