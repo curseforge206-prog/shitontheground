@@ -1,3 +1,4 @@
+
 package com.toiletsurvival.server;
 
 import com.toiletsurvival.ToiletConfig;
@@ -9,7 +10,6 @@ import com.toiletsurvival.registry.ModBlocks;
 import com.toiletsurvival.registry.ModSounds;
 import com.toiletsurvival.util.ModDamage;
 import com.toiletsurvival.util.SoundHelper;
-import com.toiletsurvival.util.StainHelper;
 import com.toiletsurvival.integration.HemodynamicsBridge;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
@@ -26,7 +26,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingEntityUseItemEvent;
-import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.minecraftforge.event.player.PlayerEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.LogicalSide;
@@ -37,7 +37,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 
-/** Logica autorevole lato server: digestione, minigioco V, WC, esplosione, macchie. */
+/** Logica autorevole lato server: digestione, minigioco V, WC, esplosione. */
 public class ServerGameHandler {
     private static final String KEY_BAR = "toiletsurvival_intestine";
     private static final String KEY_PENDING = "toiletsurvival_pending";
@@ -57,7 +57,6 @@ public class ServerGameHandler {
         }
     }
 
-    // ------------------------------------------------------------------ dati del giocatore
     public static float getBar(Player p) { return p.getPersistentData().getFloat(KEY_BAR); }
     private static float getPending(Player p) { return p.getPersistentData().getFloat(KEY_PENDING); }
     private static int stageOf(float v) { return v >= 90f ? 2 : (v >= 75f ? 1 : 0); }
@@ -94,7 +93,6 @@ public class ServerGameHandler {
                 new PacketDistributor.TargetPoint(pos.x, pos.y, pos.z, 64, level.dimension())), pkt);
     }
 
-    // ------------------------------------------------------------------ minigioco V
     public static void handlePress(ServerPlayer p) {
         if (!p.isAlive() || p.isSpectator() || p.isCreative()) return;
         long now = p.server.getTickCount();
@@ -120,7 +118,6 @@ public class ServerGameHandler {
     private static void playPressSounds(ServerPlayer p, Session s, long now) {
         RandomSource r = p.getRandom();
         float prog = s.count / (float) s.required;
-        // il suono "scoreggia" e' spezzato in parti: una dopo l'altra a ogni pressione
         int slices = ModSounds.FART_SLICES[s.tier];
         int idx = (int) Math.min(slices - 1, ((long) (s.count - 1) * slices) / s.required);
         SoundHelper.play(p, ModSounds.FART.get(idx), 0.75f + 0.25f * prog, 1.0f + (r.nextFloat() - 0.5f) * 0.06f);
@@ -148,13 +145,11 @@ public class ServerGameHandler {
         sendState(p, 0, 0, 0);
         ServerLevel level = p.serverLevel();
         Vec3 back = backVec(p);
-        // origine: dietro il giocatore, all'altezza del bacino (circa Y + 0.65)
         Vec3 origin = new Vec3(p.getX() + back.x * 0.45, p.getY() + 0.65, p.getZ() + back.z * 0.45);
-        StainHelper.evacuation(level, origin, s.tier);
-        // Hemodynamics originale: spruzzo direzionale dal punto di espulsione.
+
         HemodynamicsBridge.evacuationJet(level, p, origin, back, s.tier);
+
         if (s.tier >= ToiletConfig.FINALE_MIN_TIER.get()) {
-            // finale: urlo ed esplosione partono insieme
             SoundHelper.play(p, ModSounds.SCREAM, 1.0f, 1.0f);
             SoundHelper.play(p, ModSounds.EXPLOSION, 0.9f, 1.0f);
         } else {
@@ -163,7 +158,6 @@ public class ServerGameHandler {
         setBar(p, 0f);
     }
 
-    // ------------------------------------------------------------------ WC
     public static void startToilet(ServerPlayer p, BlockPos pos) {
         if (SESSIONS.containsKey(p.getUUID()) || !p.isAlive() || p.isSpectator() || p.isCreative()) return;
         float bar = getBar(p);
@@ -203,7 +197,6 @@ public class ServerGameHandler {
         }
     }
 
-    // ------------------------------------------------------------------ digestione / esplosione
     private static void digest(ServerPlayer p) {
         CompoundTag t = p.getPersistentData();
         float pending = t.getFloat(KEY_PENDING), bar = t.getFloat(KEY_BAR);
@@ -222,18 +215,16 @@ public class ServerGameHandler {
     private static void explode(ServerPlayer p) {
         cancelSession(p, false);
         ServerLevel level = p.serverLevel();
-        Vec3 center = p.position().add(0, p.getBbHeight() * 0.5, 0);
-        // Hemodynamics originale: esplosione intestinale, unico altro evento che genera schizzi.
+
         HemodynamicsBridge.intestinalExplosion(level, p);
+
         SoundHelper.play(p, ModSounds.SCREAM, 1.0f, 1.0f);
         SoundHelper.play(p, ModSounds.EXPLOSION, 1.0f, 0.95f);
-        StainHelper.explosion(level, center, p);
         p.getPersistentData().putFloat(KEY_PENDING, 0f);
         setBar(p, 0f);
         p.hurt(ModDamage.explosion(level), Float.MAX_VALUE);
     }
 
-    // ------------------------------------------------------------------ eventi
     @SubscribeEvent
     public static void onPlayerTick(TickEvent.PlayerTickEvent e) {
         if (e.phase != TickEvent.Phase.END || e.side != LogicalSide.SERVER || !(e.player instanceof ServerPlayer p)) return;
