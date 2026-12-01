@@ -1,0 +1,482 @@
+{
+  "strain_1": {
+    "subtitle": "subtitles.toiletsurvival.strain_1",
+    "sounds": [
+      {
+        "name": "toiletsurvival:strain_1",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "strain_2": {
+    "subtitle": "subtitles.toiletsurvival.strain_2",
+    "sounds": [
+      {
+        "name": "toiletsurvival:strain_2",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "strain_3": {
+    "subtitle": "subtitles.toiletsurvival.strain_3",
+    "sounds": [
+      {
+        "name": "toiletsurvival:strain_3",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "explosion": {
+    "subtitle": "subtitles.toiletsurvival.explosion",
+    "sounds": [
+      {
+        "name": "toiletsurvival:explosion",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "scream": {
+    "subtitle": "subtitles.toiletsurvival.scream",
+    "sounds": [
+      {
+        "name": "toiletsurvival:scream",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "flush": {
+    "subtitle": "subtitles.toiletsurvival.flush",
+    "sounds": [
+      {
+        "name": "toiletsurvival:flush",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "rumble": {
+    "subtitle": "subtitles.toiletsurvival.rumble",
+    "sounds": [
+      {
+        "name": "toiletsurvival:rumble",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "splat": {
+    "subtitle": "subtitles.toiletsurvival.splat",
+    "sounds": [
+      {
+        "name": "toiletsurvival:splat",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_1": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_1",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_2": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_2",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_3": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_3",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_4": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_4",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_5": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_5",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_6": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_6",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_7": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_7",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_8": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_8",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_9": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_9",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_10": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_10",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_11": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_11",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_12": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_12",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_13": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_13",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_14": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_14",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_15": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_15",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_16": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_16",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_17": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_17",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_18": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_18",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_19": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_19",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_20": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_20",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_21": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_21",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_22": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_22",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_23": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_23",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_24": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_24",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_25": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_25",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_26": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_26",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_27": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_27",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_28": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_28",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_29": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_29",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_30": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_30",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_31": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_31",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_32": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_32",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_33": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_33",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_34": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_34",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_35": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_35",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_36": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_36",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_37": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_37",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_38": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_38",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_39": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_39",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  },
+  "fart_40": {
+    "subtitle": "subtitles.toiletsurvival.fart",
+    "sounds": [
+      {
+        "name": "toiletsurvival:fart_40",
+        "attenuation_distance": 64,
+        "stream": false
+      }
+    ]
+  }
+}

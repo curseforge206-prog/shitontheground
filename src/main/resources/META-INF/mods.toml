@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="toiletsurvival"
+version="1.0.0"
+displayName="Toilet Survival"
+description='''Digestione, barra intestinale, minigioco di evacuazione (V), WC, esplosione intestinale e macchie persistenti. Compatibile con Sound Physics Remastered.'''
+
+[[dependencies.toiletsurvival]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.toiletsurvival]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.toiletsurvival]]
+modId="architectury"
+mandatory=true
+versionRange="[9.2.14,)"
+ordering="AFTER"
+side="BOTH"

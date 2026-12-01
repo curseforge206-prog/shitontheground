@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "toiletsurvival:block/toilet"
+    },
+    "facing=east": {
+      "model": "toiletsurvival:block/toilet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "toiletsurvival:block/toilet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "toiletsurvival:block/toilet",
+      "y": 270
+    }
+  }
+}

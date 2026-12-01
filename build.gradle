@@ -1,0 +1,55 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '1.0.0'
+group = 'com.toiletsurvival'
+
+base { archivesName = 'ToiletSurvival' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods { toiletsurvival { source sourceSets.main } }
+        }
+        client { }
+        server { args '--nogui' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    compileOnly files('libs/hemodynamics-1.0.0-1.20.1-forge.jar')
+}
+
+tasks.named('jar', Jar).configure {
+    // Integra nel JAR le classi e le risorse originali di Hemodynamics.
+    from({ zipTree(file('libs/hemodynamics-1.0.0-1.20.1-forge.jar')) }) {
+        exclude 'META-INF/**'
+        // Evita di registrare Hemodynamics come secondo mod: l'avvio è gestito dal bridge.
+        exclude 'breenihilation/hemodynamics/forge/HemodynamicsForge.class'
+    }
+    // Access Transformer richiesto da alcune classi client originali di Hemodynamics.
+    from({ zipTree(file('libs/hemodynamics-1.0.0-1.20.1-forge.jar')) }) {
+        include 'META-INF/accesstransformer.cfg'
+    }
+    archiveVersion = ''            // -> build/libs/ToiletSurvival.jar
+    manifest.attributes([
+        'Specification-Title'   : 'toiletsurvival',
+        'Implementation-Title'  : 'ToiletSurvival',
+        'Implementation-Version': '1.0.0'
+    ])
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

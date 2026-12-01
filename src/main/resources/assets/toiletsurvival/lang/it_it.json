@@ -1,0 +1,21 @@
+{
+  "block.toiletsurvival.toilet": "WC",
+  "block.toiletsurvival.stain": "Macchia",
+  "block.toiletsurvival.poop": "Cacca",
+  "key.toiletsurvival.strain": "Evacua (premi ripetutamente)",
+  "key.categories.toiletsurvival": "Toilet Survival",
+  "hud.toiletsurvival.strain": "Premi %1$s!  %2$s/%3$s",
+  "hud.toiletsurvival.toilet": "Stai usando il WC...",
+  "message.toiletsurvival.not_needed": "Non hai bisogno di andare ora.",
+  "message.toiletsurvival.cancelled": "Sei stato interrotto!",
+  "death.attack.intestinal_explosion": "%1$s è esploso per troppa digestione",
+  "subtitles.toiletsurvival.strain_1": "Sforzo leggero",
+  "subtitles.toiletsurvival.strain_2": "Sforzo",
+  "subtitles.toiletsurvival.strain_3": "Sforzo intenso",
+  "subtitles.toiletsurvival.explosion": "Esplosione",
+  "subtitles.toiletsurvival.scream": "Urlo",
+  "subtitles.toiletsurvival.flush": "Sciacquone",
+  "subtitles.toiletsurvival.rumble": "Gorgoglio di pancia",
+  "subtitles.toiletsurvival.splat": "Splat",
+  "subtitles.toiletsurvival.fart": "Rumore"
+}

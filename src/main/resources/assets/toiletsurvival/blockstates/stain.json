@@ -1,0 +1,1017 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "y": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "y": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "y": 180,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "y": 180,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "y": 270,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "y": 270,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 270,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 270,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 270,
+          "y": 270,
+          "uvlock": false
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "down": "true"
+          },
+          {
+            "big": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_main",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        }
+      ]
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "down": "true"
+          },
+          {
+            "big": "false"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_1",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_2",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_3",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_4",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_5",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_6",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_7",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_8",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_9",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_10",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_11",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 90,
+          "y": 90,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 90,
+          "y": 180,
+          "uvlock": false
+        },
+        {
+          "model": "toiletsurvival:block/stain_12",
+          "x": 90,
+          "y": 270,
+          "uvlock": false
+        }
+      ]
+    }
+  ]
+}

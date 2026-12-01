@@ -1,0 +1,21 @@
+{
+  "block.toiletsurvival.toilet": "Toilet",
+  "block.toiletsurvival.stain": "Stain",
+  "block.toiletsurvival.poop": "Poop",
+  "key.toiletsurvival.strain": "Evacuate (press repeatedly)",
+  "key.categories.toiletsurvival": "Toilet Survival",
+  "hud.toiletsurvival.strain": "Press %1$s!  %2$s/%3$s",
+  "hud.toiletsurvival.toilet": "Using the toilet...",
+  "message.toiletsurvival.not_needed": "You don't need to go right now.",
+  "message.toiletsurvival.cancelled": "You were interrupted!",
+  "death.attack.intestinal_explosion": "%1$s burst from too much digestion",
+  "subtitles.toiletsurvival.strain_1": "Light straining",
+  "subtitles.toiletsurvival.strain_2": "Straining",
+  "subtitles.toiletsurvival.strain_3": "Hard straining",
+  "subtitles.toiletsurvival.explosion": "Explosion",
+  "subtitles.toiletsurvival.scream": "Scream",
+  "subtitles.toiletsurvival.flush": "Toilet flushes",
+  "subtitles.toiletsurvival.rumble": "Stomach rumbles",
+  "subtitles.toiletsurvival.splat": "Splat",
+  "subtitles.toiletsurvival.fart": "Squelchy noise"
+}
